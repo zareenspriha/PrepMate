@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Password Recovery</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #bff8a6;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    .app-title {
+      margin-top: 20px;
+      font-size: 34px;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+
+    .phone {
+      width: 380px;
+      margin: 30px auto 60px auto;
+      background: #a6f5a0;
+      padding: 40px 20px;
+      border-radius: 40px;
+      border: 8px solid #000;
+      box-sizing: border-box;
+    }
+
+    .phone h2 {
+      margin: 0 0 10px 0;
+      font-size: 22px;
+    }
+
+    .phone p {
+      margin: 0 0 20px 0;
+      color: #333;
+      font-size: 14px;
+    }
+
+    label {
+      display: block;
+      text-align: left;
+      margin: 15px auto 5px auto;
+      width: 80%;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    input {
+      width: 80%;
+      padding: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+      box-sizing: border-box;
+    }
+
+    button {
+      margin-top: 25px;
+      width: 70%;
+      padding: 12px;
+      background: #ffffff;
+      border: none;
+      font-size: 16px;
+      font-weight: 700;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #f0f0f0;
+    }
+
+    a {
+      color: #000;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 class="app-title">PrepMate</h1>
+
+  <div class="phone">
+    <h2>Password Recovery</h2>
+    <p>Enter your email and the answer to your security question.</p>
+
+    <form action="/forgot" method="POST">
+      <label>EMAIL</label>
+      <input type="email" name="email" placeholder="youremail@gmail.com" required>
+
+      <label>Security Answer</label>
+      <input type="text" name="securityAnswer" placeholder="Your answer" required>
+
+      <button type="submit">RECOVER PASSWORD</button>
+    </form>
+
+    <p style="margin-top: 15px;">
+      <a href="/login">Back to login</a>
+    </p>
+  </div>
+
+</body>
+</html>
